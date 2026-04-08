@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: customweaponry
+Specification-Vendor: Marvin de Graaf
+Specification-Version: 1.0.0
+Implementation-Title: Custom Weaponry
+Implementation-Version: 1.0.0
+Implementation-Vendor: Marvin de Graaf
+Implementation-Timestamp: 2026-04-07T21:05:11+0200
+
