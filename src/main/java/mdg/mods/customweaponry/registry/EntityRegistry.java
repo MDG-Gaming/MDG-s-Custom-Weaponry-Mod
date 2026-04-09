@@ -15,8 +15,8 @@ public class EntityRegistry {
     public static final RegistryObject<EntityType<AnchorHookEntity>> ANCHOR_HOOK =
             ENTITY_TYPES.register("anchor_hook", () ->
                     EntityType.Builder.<AnchorHookEntity>of(AnchorHookEntity::new, MobCategory.MISC)
-            .sized(0.5f, 0.5f)
-            .clientTrackingRange(4)
-            .updateInterval(20)
-            .build("anchor_hook"));
+                            .sized(1f, 1f)
+                            .clientTrackingRange(4)
+                            .updateInterval(1)
+                            .build("anchor_hook"));
 }

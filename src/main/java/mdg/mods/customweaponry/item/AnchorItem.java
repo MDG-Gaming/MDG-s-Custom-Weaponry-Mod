@@ -30,13 +30,14 @@ public class AnchorItem extends PickaxeItem {
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         if (level.isClientSide) return InteractionResultHolder.pass(player.getItemInHand(hand));
+        if (hand == InteractionHand.OFF_HAND) return InteractionResultHolder.pass(player.getItemInHand(hand));
 
         UUID id = player.getUUID();
 
         if (activeHooks.containsKey(id)) {
             AnchorHookEntity hook = activeHooks.get(id);
             if (!hook.isRemoved()) {
-                hook.retract();
+                hook.discard();
             }
             activeHooks.remove(id);
         }
